@@ -3,27 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Market Rewind</title>
+<title>Market Rewind Uploader</title>
 <style>
   body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #0b1220; color: #e6ebf5; line-height: 1.6; }
   main { max-width: 680px; margin: 0 auto; padding: 56px 20px; }
   h1 { font-size: 2.2rem; margin: 0 0 8px; } h1 span { color: #f5b942; }
-  p { color: #b9c3d6; } a { color: #f5b942; }
+  h2 { font-size: 1.15rem; margin-top: 32px; color: #f5b942; }
+  p, li { color: #b9c3d6; } a { color: #f5b942; }
   footer { margin-top: 48px; font-size: .9rem; color: #7d8aa3; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Market <span>Rewind</span></h1>
-  <p>Market Rewind is an independent YouTube channel with short, factual videos about the stock market: daily recaps,
-     the week's biggest stories, and "what if you had invested" history charts built from end-of-day price data.</p>
-  <p>Videos are for information only and are not investment advice. Scripts are drafted with AI assistance, the voice
-     is synthetic, and every video is reviewed by a human before it is published.</p>
-  <p><strong>Market Rewind Uploader</strong> is the channel's own internal tool. It uses the YouTube Data API to upload
-     the channel's finished videos to the channel's own YouTube account, as private drafts for review. It is not
-     offered to anyone else and does not access other people's YouTube accounts.</p>
+  <h1>Market Rewind <span>Uploader</span></h1>
+  <p>Market Rewind Uploader is the internal publishing tool of the Market Rewind YouTube channel.</p>
+
+  <h2>What the app does</h2>
+  <p>The app uploads the channel's own finished videos to the channel's own YouTube account through the YouTube Data
+     API, as <strong>private</strong> videos. The channel owner then watches each video in YouTube Studio and decides
+     whether to publish it. The app only works on the Market Rewind channel; it is not offered to other users and it
+     never accesses anyone else's YouTube account.</p>
+
+  <h2>Why it asks for Google access</h2>
+  <ul>
+    <li><code>youtube.upload</code>: to upload the channel's videos with their title, description and tags.</li>
+    <li><code>youtube.readonly</code>: to check that an upload finished and read its status.</li>
+  </ul>
+  <p>No personal data about viewers or other people is collected. Details are in the
+     <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>About the channel</h2>
+  <p>Market Rewind publishes short, factual videos about the stock market: daily recaps, the week's biggest stories,
+     and "what if you had invested" history charts built from end-of-day price data. Videos are for information only
+     and are not investment advice. Scripts are drafted with AI assistance, the voice is synthetic, and every video is
+     reviewed by a human before it is published.</p>
+
   <p><a href="privacy.html">Privacy policy</a></p>
-  <footer>Market Rewind</footer>
+  <footer>Market Rewind Uploader</footer>
 </main>
 </body>
 </html>
